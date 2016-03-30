@@ -1,0 +1,1 @@
+Una operativa sobre los filtros.
